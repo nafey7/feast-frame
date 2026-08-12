@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { Utensils, Github, Twitter, Linkedin } from "lucide-react";
 
 export function Footer() {
@@ -49,6 +50,11 @@ export function Footer() {
           <div>
             <h3 className="font-semibold text-foreground mb-4">Company</h3>
             <ul className="space-y-2">
+              <li>
+                <Link href="/partner" className="text-sm text-foreground/60 hover:text-foreground transition-colors">
+                  Partner with us
+                </Link>
+              </li>
               <li>
                 <a href="#" className="text-sm text-foreground/60 hover:text-foreground transition-colors">
                   About

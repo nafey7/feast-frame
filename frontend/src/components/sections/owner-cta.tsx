@@ -23,7 +23,7 @@ export function OwnerCTA() {
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <Link href="/signup">
+                        <Link href="/partner">
                             <Button size="lg" className="bg-orange-600 hover:bg-orange-700 text-white px-8 py-6 text-lg rounded-xl shadow-lg hover:shadow-xl transition-all duration-200">
                                 List Your Restaurant
                                 <ArrowRight className="ml-2 h-5 w-5" />
